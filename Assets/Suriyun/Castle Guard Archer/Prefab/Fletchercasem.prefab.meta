@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 51789ea54bf65444e89dc8cf0b4a0d86
+timeCreated: 1491034777
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 86932
+  packageName: Castle Guard Archer
+  packageVersion: 3.4
+  assetPath: Assets/Suriyun/Castle Guard Archer/Prefab/Fletchercasem.prefab
+  uploadId: 1099110

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e56017883f12d89488e68c7ce31f58ed
+timeCreated: 1476243520
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 86932
+  packageName: Castle Guard Archer
+  packageVersion: 3.4
+  assetPath: Assets/Suriyun/Castle Guard Archer/Materials/Weapon/BowMG.mat
+  uploadId: 1099110
